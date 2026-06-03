@@ -1,0 +1,21 @@
+{
+  "name": "offckb-dao-devnet-ts",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "tsx src/dao-devnet.ts",
+    "start:devnet": "offckb node",
+    "ci": "npm run build && ./run.sh"
+  },
+  "dependencies": {
+    "@ckb-ccc/core": "1.12.5",
+    "@offckb/cli": "0.4.6"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.15",
+    "tsx": "4.19.2",
+    "typescript": "5.5.4"
+  }
+}
